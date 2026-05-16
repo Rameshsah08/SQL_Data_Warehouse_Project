@@ -6,7 +6,7 @@
 --           source systems. Silver Layer holds cleaned and
 --           standardized data transformed from the Bronze Layer.
 --
---   ⚠ WARNING: Drops and recreates all Silver Layer tables.
+--   WARNING: Drops and recreates all Silver Layer tables.
 --      Run silver_layer_load.sql afterwards to reload data.
 -- ============================================================
 
