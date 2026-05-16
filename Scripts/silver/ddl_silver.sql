@@ -1,8 +1,6 @@
 -- ============================================================
 -- Script  : silver_layer_ddl.sql
--- Project : SQL Data Warehouse Project
--- Author  : [Your Name]
--- Date    : 2024
+
 -- ============================================================
 -- Purpose : Creates all Silver Layer tables for CRM and ERP
 --           source systems. Silver Layer holds cleaned and
